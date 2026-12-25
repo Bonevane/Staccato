@@ -118,6 +118,15 @@ export default function App() {
         className="bg-bg-elevated/40 border-t border-secondary/10"
       >
         <SettingsPanel />
+        <footer className="pb-8 text-center text-xs font-ui text-secondary">
+          Made by{" "}
+          <a
+            href="https://bonevane.dev"
+            className="text-primary-full/70 hover:text-accent transition-colors"
+          >
+            Bonevane (Rafay Ahmad)
+          </a>
+        </footer>
       </div>
 
       {/* ── Overlays (modals) ── */}
